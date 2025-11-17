@@ -1,13 +1,13 @@
-package com.example.ComfortableSoft;
+package com.example.ComfortSoft;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class ComfortableSoftApplication {
+public class ComfortSoftApplication {
 
 	public static void main(String[] args) {
-		SpringApplication.run(ComfortableSoftApplication.class, args);
+		SpringApplication.run(ComfortSoftApplication.class, args);
 	}
 
 }

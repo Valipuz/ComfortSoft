@@ -1,6 +1,6 @@
-package com.example.ComfortableSoft.controller;
+package com.example.ComfortSoft.controller;
 
-import com.example.ComfortableSoft.service.NumberService;
+import com.example.ComfortSoft.service.NumberService;
 import io.swagger.v3.oas.annotations.Operation;
 import io.swagger.v3.oas.annotations.tags.Tag;
 import org.springframework.beans.factory.annotation.Autowired;

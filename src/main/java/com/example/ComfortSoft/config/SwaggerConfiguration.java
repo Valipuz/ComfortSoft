@@ -1,4 +1,4 @@
-package com.example.ComfortableSoft.config;
+package com.example.ComfortSoft.config;
 
 import io.swagger.v3.oas.models.OpenAPI;
 import io.swagger.v3.oas.models.info.Info;
@@ -20,7 +20,7 @@ public class SwaggerConfiguration {
                         )
                 )
                 .info(
-                        new Info().title("Comfortable Soft test task").description("Получение N-ного минимального числа из локального Excel-файла")
+                        new Info().title("Comfort Soft test task").description("Получение N-ного минимального числа из локального Excel-файла")
                 );
     }
 }

@@ -1,6 +1,6 @@
-package com.example.ComfortableSoft.service.impl;
+package com.example.ComfortSoft.service.impl;
 
-import com.example.ComfortableSoft.service.NumberService;
+import com.example.ComfortSoft.service.NumberService;
 import org.apache.poi.ss.usermodel.*;
 import org.apache.poi.xssf.usermodel.XSSFWorkbook;
 import org.springframework.stereotype.Service;

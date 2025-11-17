@@ -9,10 +9,10 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.example</groupId>
-	<artifactId>ComfortableSoft</artifactId>
+	<artifactId>ComfortSoft</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>ComfortableSoft</name>
-	<description>Comfortable Soft test task</description>
+	<name>ComfortSoft</name>
+	<description>Comfort Soft test task</description>
 	<url/>
 	<licenses>
 		<license/>

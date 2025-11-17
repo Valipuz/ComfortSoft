@@ -1,4 +1,4 @@
-package com.example.ComfortableSoft.service;
+package com.example.ComfortSoft.service;
 
 import java.io.IOException;
 
